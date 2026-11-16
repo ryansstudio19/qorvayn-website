@@ -75,10 +75,10 @@ export async function renderOgImage({ eyebrow, title, subtitle, accent }: OgOpti
 export const OG_PAGES = {
   home: {
     eyebrow: 'HUMAN-CENTERED TECHNOLOGY',
-    title: 'AI Operating System, eSkypixx and GoalWear',
+    title: 'RYNEKA, eSkypixx, GoalWear & Orbyn',
     subtitle: 'Remote-first. Founded 10 March 2026 in Bangladesh.',
     accent: '#4F8CFF',
-    alt: 'QORVAYN: AI Operating System, eSkypixx and GoalWear',
+    alt: 'QORVAYN: RYNEKA, eSkypixx, GoalWear and Orbyn',
   },
   ryneka: {
     eyebrow: 'QORVAYN PRODUCT',
@@ -100,5 +100,12 @@ export const OG_PAGES = {
     subtitle: 'Football jerseys and football streetwear.',
     accent: '#00FF66',
     alt: 'GoalWear, football jerseys and streetwear by QORVAYN',
+  },
+  orbyn: {
+    eyebrow: 'QORVAYN PRODUCT · LIVE BETA',
+    title: 'Orbyn',
+    subtitle: 'A private shared space for two people apart, with live presence and a side-by-side Photobooth.',
+    accent: '#F43F5E',
+    alt: 'Orbyn, a private shared space for couples apart by QORVAYN',
   },
 } as const;

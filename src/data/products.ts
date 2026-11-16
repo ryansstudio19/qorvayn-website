@@ -1,4 +1,4 @@
-export type ProductId = 'ryneka' | 'skypics' | 'goalwear';
+export type ProductId = 'ryneka' | 'skypics' | 'goalwear' | 'orbyn';
 
 export interface ConceptCard {
   title: string;
@@ -99,11 +99,40 @@ export const PRODUCTS: Product[] = [
           'Exploring the intersection of street culture and football aesthetics in a digital-first format.',
       },
       {
-        title: 'Digital Shopping Experience',
+        title: 'Digital Shopping',
         description:
-          'A future-facing approach to fashion commerce — not yet operational as a live store.',
+          'A product direction focused on clean, modern e-commerce experiences.',
       },
     ],
-    principles: ['craftsmanship', 'accessibility', 'long-term'],
+    principles: ['craftsmanship', 'accessibility', 'human-centered'],
+  },
+  {
+    id: 'orbyn',
+    name: 'Orbyn',
+    tagline: 'A private shared space for two people apart.',
+    description:
+      'A private shared space for couples in long-distance relationships, featuring live presence, shared rooms, memories, and a live side-by-side Photobooth.',
+    href: '/products/orbyn',
+    accent: '#F43F5E',
+    accentLight: '#FB7185',
+    status: 'Live beta',
+    conceptCards: [
+      {
+        title: 'Shared Sanctuary',
+        description:
+          'One private space per couple with both local times, Same-Moon card, daily questions, Whispers voice notes, and sealed love letters.',
+      },
+      {
+        title: 'Live Photobooth',
+        description:
+          'On-device background cut-out that places both partners side by side in one shared scene with synced countdowns, filters, and photo strips.',
+      },
+      {
+        title: 'Together Across Time Zones',
+        description:
+          'Real-time room presence, touch pad, and heartbeats alongside calm asynchronous moments that wait gently across time zones.',
+      },
+    ],
+    principles: ['privacy', 'human-centered', 'craftsmanship'],
   },
 ];

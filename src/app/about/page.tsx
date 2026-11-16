@@ -103,6 +103,16 @@ const ECOSYSTEM_PRODUCTS = [
     href: '/products/goalwear',
     accent: '#34D399',
   },
+  {
+    id: 'orbyn',
+    name: 'Orbyn',
+    tagline: 'A private shared space for two people apart.',
+    status: 'Live Beta',
+    description:
+      'Orbyn is a private shared space for couples in long-distance relationships, featuring live presence, nine shared rooms, memories, and an on-device side-by-side Live Photobooth.',
+    href: '/products/orbyn',
+    accent: '#F43F5E',
+  },
 ];
 
 const CORE_VALUES_LIST = [
@@ -571,9 +581,13 @@ export default function AboutPage() {
                 <Link href="/products/skypics" className="text-[#7DB0FF] hover:underline underline-offset-4">
                   eSkypixx sky and nature photography platform
                 </Link>
-                , and digital commerce through{' '}
+                , digital commerce through{' '}
                 <Link href="/products/goalwear" className="text-[#7DB0FF] hover:underline underline-offset-4">
                   GoalWear football jerseys and streetwear
+                </Link>
+                , and private human connection through{' '}
+                <Link href="/products/orbyn" className="text-[#FB7185] hover:underline underline-offset-4">
+                  Orbyn for couples apart
                 </Link>
                 , with every milestone documented in our{' '}
                 <Link href="/changelog" className="text-[#7DB0FF] hover:underline underline-offset-4">

@@ -10,18 +10,19 @@ import { BLOG_POSTS } from '@/data/blog';
  * from `PAGE_SEO.blog` in `src/data/seo.ts` and add `'/blog'` to `LAST_MODIFIED` below.
  */
 const LAST_MODIFIED: Record<string, string> = {
-  '/': '2026-11-04',
-  '/about': '2026-11-04',
-  '/products': '2026-11-04',
-  '/products/ryneka': '2026-11-04',
-  '/products/skypics': '2026-11-04',
-  '/products/goalwear': '2026-11-04',
-  '/team': '2026-11-04',
-  '/future': '2026-11-04',
-  '/changelog': '2026-11-04',
+  '/': '2026-11-17',
+  '/about': '2026-11-17',
+  '/products': '2026-11-17',
+  '/products/ryneka': '2026-11-17',
+  '/products/skypics': '2026-11-17',
+  '/products/goalwear': '2026-11-17',
+  '/products/orbyn': '2026-11-17',
+  '/team': '2026-11-09',
+  '/future': '2026-11-17',
+  '/changelog': '2026-11-17',
   '/contact': '2026-11-04',
   '/privacy': '2026-11-04',
-  '/terms': '2026-11-04',
+  '/terms': '2026-11-17',
 };
 
 const PRIORITY: Record<string, number> = {
@@ -30,6 +31,7 @@ const PRIORITY: Record<string, number> = {
   '/products/ryneka': 0.8,
   '/products/skypics': 0.8,
   '/products/goalwear': 0.8,
+  '/products/orbyn': 0.85,
   '/about': 0.7,
   '/team': 0.6,
   '/future': 0.6,

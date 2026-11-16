@@ -77,6 +77,7 @@ const ROUTES_WITH_CUSTOM_OG_IMAGE = new Set([
   '/products/ryneka',
   '/products/skypics',
   '/products/goalwear',
+  '/products/orbyn',
 ]);
 
 /**

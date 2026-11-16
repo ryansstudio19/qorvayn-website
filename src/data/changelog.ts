@@ -12,10 +12,28 @@ export interface ChangelogEntry {
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
   {
+    id: 'orbyn-live-beta-launch',
+    version: 'v1.3.0',
+    date: '12 November 2026',
+    badge: 'Latest Release',
+    title: 'Orbyn Live Beta — Private Shared Space for Couples Apart',
+    description:
+      'Introduced Orbyn into the QORVAYN product ecosystem: a private, installable web app for two people in a long-distance relationship, featuring real-time room presence, nine shared rooms, and a live side-by-side Photobooth.',
+    category: 'Ecosystem',
+    categoryColor: '#F43F5E',
+    highlights: [
+      'Launched Orbyn Live Beta (orbyn-drab.vercel.app) with strict two-person row-level security and single-use 14-day invite links',
+      'Engineered Live Photobooth with on-device MediaPipe background removal placing both partners side by side in shared scenes',
+      'Built 26 optical filters, 16 synced effects, synced countdowns, and a custom photo strip designer',
+      'Created nine dedicated couple rooms: Sanctuary (Same-Moon card & dual local clocks), Daily Question, Live Presence/Touch/Heartbeat, Whispers, Memories, Sealed Love Letters, Roadmap, Date Lounge (with AI planner), and Shared Songs',
+      'Added full Orbyn product architecture page (/products/orbyn) with custom 3D dual-sphere orbital visual and FAQ structured data',
+    ],
+  },
+  {
     id: 'seo-infrastructure-optimization',
     version: 'v1.2.0',
     date: '24 September 2026',
-    badge: 'Latest Release',
+    badge: 'Infrastructure',
     title: 'Production Infrastructure & Search Knowledge Architecture',
     description:
       'Engineered enterprise-grade performance and indexing optimizations. Configured official Schema.org Knowledge Graph structured data, zero-overhead client rendering, and high-performance WebGL state management.',
@@ -63,7 +81,7 @@ export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
       'Implemented procedural WebGL orbital filament shader background with custom fragment calculations',
       'Introduced comprehensive company manifesto, principles, and remote-first culture documentation',
       'Integrated high-fidelity contact portal and automated direct messaging pipeline',
-      'Built verified sitemap.xml and robots.txt routes covering all 14 ecosystem destinations',
+      'Built verified sitemap.xml and robots.txt routes covering all ecosystem destinations',
     ],
   },
   {

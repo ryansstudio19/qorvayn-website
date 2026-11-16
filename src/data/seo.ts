@@ -17,10 +17,10 @@ export interface PageSeo {
 export const PAGE_SEO = {
   home: {
     path: '/',
-    title: 'QORVAYN | AI Operating System, eSkypixx and GoalWear',
+    title: 'QORVAYN | RYNEKA, eSkypixx, GoalWear & Orbyn',
     absoluteTitle: true,
     description:
-      'QORVAYN is a remote-first technology company from Bangladesh building RYNEKA, an AI Operating System, plus eSkypixx and GoalWear, all human-centered.',
+      'QORVAYN is a remote-first technology company from Bangladesh building RYNEKA, eSkypixx, GoalWear, and Orbyn—human-centered digital products.',
   },
   about: {
     path: '/about',
@@ -30,9 +30,9 @@ export const PAGE_SEO = {
   },
   products: {
     path: '/products',
-    title: 'Products: RYNEKA AI OS, eSkypixx and GoalWear',
+    title: 'Products: RYNEKA, eSkypixx, GoalWear and Orbyn',
     description:
-      'Explore the QORVAYN product ecosystem: RYNEKA, an AI Operating System, eSkypixx for sky and nature photography, and GoalWear football jerseys and streetwear.',
+      'Explore the QORVAYN product ecosystem: RYNEKA AI OS, eSkypixx visual platform, GoalWear football streetwear, and Orbyn for long-distance couples.',
   },
   ryneka: {
     path: '/products/ryneka',
@@ -52,6 +52,12 @@ export const PAGE_SEO = {
     description:
       'GoalWear is a football jersey and streetwear brand within the QORVAYN ecosystem, featuring player-edition national kits, club jerseys and football fashion.',
   },
+  orbyn: {
+    path: '/products/orbyn',
+    title: 'Orbyn: Private Shared Space for Couples Apart',
+    description:
+      'Orbyn is a private shared space by QORVAYN for couples in long-distance relationships, featuring live presence, shared rooms, and a live side-by-side Photobooth.',
+  },
   team: {
     path: '/team',
     title: 'Meet the Team: Founders and Core Members',
@@ -68,7 +74,7 @@ export const PAGE_SEO = {
     path: '/changelog',
     title: 'Changelog: Product Updates and Release Notes',
     description:
-      'Follow the progress of QORVAYN and its products. A public changelog of updates, releases and milestones across RYNEKA, eSkypixx, GoalWear and our website.',
+      'Follow the progress of QORVAYN and its products. A public changelog of updates, releases and milestones across RYNEKA, eSkypixx, GoalWear, Orbyn and our website.',
   },
   contact: {
     path: '/contact',
@@ -100,7 +106,7 @@ export const PAGE_SEO = {
     path: '/blog',
     title: 'Blog: Engineering Notes and Ecosystem Dispatches',
     description:
-      'Read engineering articles, product architecture notes and ecosystem updates from QORVAYN covering RYNEKA, eSkypixx and GoalWear.',
+      'Read engineering articles, product architecture notes and ecosystem updates from QORVAYN covering RYNEKA, eSkypixx, GoalWear and Orbyn.',
     noindex: true,
   },
 } as const satisfies Record<string, PageSeo>;

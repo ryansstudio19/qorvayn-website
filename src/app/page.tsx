@@ -112,7 +112,7 @@ export default function HomePage() {
             />
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 card-perspective">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 card-perspective">
             {PRODUCTS.map((product, i) => (
               <GlassCard
                 key={product.id}
@@ -279,6 +279,10 @@ export default function HomePage() {
                   , and{' '}
                   <Link href="/products/goalwear" className="text-[#7DB0FF] hover:underline underline-offset-4">
                     GoalWear football jerseys and streetwear
+                  </Link>
+                  , and{' '}
+                  <Link href="/products/orbyn" className="text-[#FB7185] hover:underline underline-offset-4">
+                    Orbyn for couples apart
                   </Link>{' '}
                   with the{' '}
                   <Link href="/team" className="text-[#7DB0FF] hover:underline underline-offset-4">
