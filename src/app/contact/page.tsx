@@ -43,10 +43,10 @@ export default function ContactPage() {
               <Reveal>
                 <div className="glass rounded-3xl p-8 sm:p-12 border border-white/10">
                   <div className="mb-8">
-                    <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF] mb-2 block">
-                      Direct Transmission
+                    <span className="text-[11px] font-mono font-medium tracking-[0.18em] uppercase text-[#94A3B8] mb-2 block">
+                      01 / Message
                     </span>
-                    <h2 className="font-display font-bold text-[#F5F7FA] text-3xl">
+                    <h2 className="font-display font-semibold text-[#F8FAFC] text-3xl">
                       Send a message
                     </h2>
                   </div>

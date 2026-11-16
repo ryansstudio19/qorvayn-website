@@ -14,17 +14,11 @@ import {
   ArrowRight,
   ChevronRight,
   Cpu,
-  Globe,
   Layers,
-  Lightbulb,
-  Heart,
-  Shield,
-  Gem,
   Sparkles,
   Palette,
   ShoppingBag,
   Compass,
-  Telescope,
 } from 'lucide-react';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.about);
@@ -66,7 +60,7 @@ const WHAT_WE_DO_AREAS = [
     number: '05',
     title: 'Product Innovation',
     description:
-      'Researching, planning, and developing new ideas that may grow into future products within the QORVAYN ecosystem.',
+      'Researching, planning, and developing new ideas that grow into products within the QORVAYN ecosystem.',
     icon: Compass,
     accent: '#F472B6',
   },
@@ -77,7 +71,7 @@ const ECOSYSTEM_PRODUCTS = [
     id: 'ryneka',
     name: 'RYNEKA',
     tagline: 'The Future Thinks With You.',
-    status: 'Concept & Product Vision',
+    status: 'Product Vision',
     description:
       'RYNEKA is an AI Operating System concept designed to help users think, create, automate, and manage their digital lives through intelligent, modular, and privacy-first technology.',
     href: '/products/ryneka',
@@ -120,37 +114,31 @@ const CORE_VALUES_LIST = [
     number: '01',
     title: 'Innovation',
     description: 'We challenge conventional approaches and build what comes next.',
-    icon: Lightbulb,
   },
   {
     number: '02',
     title: 'Human-Centered Technology',
     description: 'Technology should serve people, not complicate their lives.',
-    icon: Heart,
   },
   {
     number: '03',
     title: 'Accessibility',
     description: 'Powerful technology should be available to more people.',
-    icon: Globe,
   },
   {
     number: '04',
     title: 'Privacy',
     description: 'People should have control over their data and digital lives.',
-    icon: Shield,
   },
   {
     number: '05',
     title: 'Craftsmanship',
     description: 'We care about the details behind every product we create.',
-    icon: Gem,
   },
   {
     number: '06',
     title: 'Long-Term Thinking',
     description: 'We build for the future, not just for the moment.',
-    icon: Telescope,
   },
 ];
 
@@ -218,14 +206,14 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <div className="lg:col-span-7">
               <Reveal>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF]" />
-                  <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
-                    Identity & Grounding
+                <div className="inline-flex items-center gap-2.5 mb-5">
+                  <span className="w-4 h-[1px] bg-[#4F8CFF]/70" aria-hidden="true" />
+                  <span className="text-[11px] font-mono font-medium tracking-[0.18em] uppercase text-[#94A3B8]">
+                    01 / Who We Are
                   </span>
                 </div>
-                <h2 className="font-display font-bold text-[#F5F7FA] text-3xl sm:text-4xl lg:text-5xl leading-tight mb-8">
-                  A Company Built Around Possibility.
+                <h2 className="font-display font-semibold text-[#F8FAFC] text-3xl sm:text-4xl lg:text-5xl leading-[1.08] tracking-[-0.03em] mb-8">
+                  A company built around possibility.
                 </h2>
               </Reveal>
 
@@ -249,9 +237,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-5">
               <Reveal delay={0.12}>
-                <div className="rounded-3xl p-7 sm:p-9 bg-[#0B0F17]/90 border border-white/10 relative overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.4)]">
-                  <div className="absolute top-0 right-0 w-48 h-48 bg-[#4F8CFF]/5 rounded-full blur-3xl pointer-events-none" />
-                  
+                <div className="rounded-3xl p-7 sm:p-9 bg-[#0B0F17]/90 border border-white/10 relative overflow-hidden">
                   <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#7DB0FF] block mb-6">
                     Company Factsheet
                   </span>
@@ -262,8 +248,8 @@ export default function AboutPage() {
                       <span className="text-[#F5F7FA] font-medium">QORVAYN</span>
                     </div>
                     <div className="py-3.5 flex items-center justify-between">
-                      <span className="text-[#6B7280] font-mono text-xs uppercase">Founder & CEO</span>
-                      <a href="https://ryanzannah.online" className="text-[#F5F7FA] font-medium underline decoration-[#7DB0FF]/50 underline-offset-4 transition-colors hover:text-[#7DB0FF] hover:decoration-[#7DB0FF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DB0FF] rounded-sm">Ryan Zannah</a>
+                      <span className="text-[#6B7280] font-mono text-xs uppercase">Founder &amp; CEO</span>
+                      <span className="text-[#F5F7FA] font-medium">Ryan Zannah</span>
                     </div>
                     <div className="py-3.5 flex items-center justify-between gap-4">
                       <span className="text-[#6B7280] font-mono text-xs uppercase shrink-0">Co-Founders</span>
@@ -286,11 +272,6 @@ export default function AboutPage() {
                       <span className="text-[#F5F7FA] font-medium text-right text-xs">Software · Media · Commerce</span>
                     </div>
                   </div>
-
-                  <div className="mt-8 pt-5 border-t border-white/10 flex items-center gap-2.5 text-xs text-[#94A3B8]">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Active early-stage development</span>
-                  </div>
                 </div>
               </Reveal>
             </div>
@@ -303,27 +284,22 @@ export default function AboutPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Guiding Horizon"
+              eyebrow="02 / Mission & Vision"
               title="Mission & Vision"
-              description="The principles that guide our work today and the future we are actively building toward."
+              description="The purpose that guides our work today and the future we are building toward."
               className="mb-16"
             />
           </Reveal>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
-            {/* Mission */}
             <Reveal delay={0.06}>
-              <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D]/80 border border-white/10 relative overflow-hidden flex flex-col justify-between h-full group hover:border-[#4F8CFF]/40 transition-colors duration-500">
-                <div className="absolute top-0 right-0 w-40 h-40 bg-[#4F8CFF]/10 rounded-full blur-3xl pointer-events-none" />
+              <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D]/80 border border-white/10 relative overflow-hidden flex flex-col justify-between h-full">
                 <div>
-                  <div className="flex items-center gap-2.5 mb-6">
-                    <span className="w-2 h-2 rounded-full bg-[#4F8CFF]" />
-                    <span className="text-xs font-mono font-bold tracking-[0.2em] uppercase text-[#4F8CFF]">
-                      Our Mission
-                    </span>
-                  </div>
+                  <span className="text-xs font-mono tracking-[0.2em] uppercase text-[#4F8CFF] block mb-6">
+                    Our Mission
+                  </span>
 
-                  <blockquote className="font-display font-bold text-[#F5F7FA] text-2xl sm:text-3xl leading-snug mb-6">
+                  <blockquote className="font-display font-semibold text-[#F8FAFC] text-2xl sm:text-3xl leading-snug mb-6">
                     &ldquo;To build powerful, accessible, and human-centered technology that helps people think, create, work, and live better in the digital world.&rdquo;
                   </blockquote>
 
@@ -331,42 +307,23 @@ export default function AboutPage() {
                     We aim to make technology more useful and approachable by developing products that combine intelligent functionality with thoughtful design.
                   </p>
                 </div>
-
-                <div className="mt-10 pt-6 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono text-[#6B7280]">
-                  <span className="uppercase tracking-wider text-[#94A3B8]">Immediate Anchor</span>
-                  <span className="text-[#7DB0FF]">Human-Centered Core</span>
-                </div>
               </div>
             </Reveal>
 
-            {/* Vision */}
             <Reveal delay={0.12}>
-              <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D]/80 border border-white/10 relative overflow-hidden flex flex-col justify-between h-full group hover:border-[#38BDF8]/40 transition-colors duration-500">
-                <div className="absolute top-0 right-0 w-40 h-40 bg-[#38BDF8]/10 rounded-full blur-3xl pointer-events-none" />
+              <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D]/80 border border-white/10 relative overflow-hidden flex flex-col justify-between h-full">
                 <div>
-                  <div className="flex items-center gap-2.5 mb-6">
-                    <span className="w-2 h-2 rounded-full bg-[#38BDF8]" />
-                    <span className="text-xs font-mono font-bold tracking-[0.2em] uppercase text-[#38BDF8]">
-                      Our Vision
-                    </span>
-                  </div>
+                  <span className="text-xs font-mono tracking-[0.2em] uppercase text-[#38BDF8] block mb-6">
+                    Our Vision
+                  </span>
 
-                  <blockquote className="font-display font-bold text-[#F5F7FA] text-2xl sm:text-3xl leading-snug mb-6">
+                  <blockquote className="font-display font-semibold text-[#F8FAFC] text-2xl sm:text-3xl leading-snug mb-6">
                     &ldquo;To build a global technology ecosystem where intelligent software, creative tools, and digital experiences work together to empower people and shape the future.&rdquo;
                   </blockquote>
 
-                  <p className="text-[#94A3B8] text-base leading-relaxed mb-4">
+                  <p className="text-[#94A3B8] text-base leading-relaxed">
                     We envision a future where technology works alongside people, expands their possibilities, and helps them accomplish more.
                   </p>
-
-                  <div className="p-3 rounded-xl bg-white/[0.03] border border-white/[0.06] text-xs text-[#94A3B8] leading-relaxed">
-                    Global expansion is framed as our long-term vision and aspirational trajectory as the company matures.
-                  </div>
-                </div>
-
-                <div className="mt-10 pt-6 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono text-[#94A3B8]">
-                  <span className="uppercase tracking-wider text-[#94A3B8]">Long-Term Trajectory</span>
-                  <span className="text-[#38BDF8]">Ecosystem Future</span>
                 </div>
               </div>
             </Reveal>
@@ -379,9 +336,9 @@ export default function AboutPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Areas of Exploration"
-              title="What We Do"
-              description="QORVAYN develops and explores digital products across multiple areas of technology."
+              eyebrow="03 / What We Do"
+              title="Areas of Focus"
+              description="QORVAYN develops and explores digital products across five core areas."
               className="mb-16"
             />
           </Reveal>
@@ -391,33 +348,21 @@ export default function AboutPage() {
               const Icon = area.icon;
               return (
                 <Reveal key={area.number} delay={i * 0.06}>
-                  <div className="rounded-2xl p-7 sm:p-8 bg-[#0B0F17]/60 border border-white/[0.08] hover:border-white/20 transition-all duration-300 flex flex-col justify-between h-full group hover:shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
-                    <div>
-                      <div className="flex items-center justify-between mb-6">
-                        <span className="text-xs font-mono font-bold tracking-[0.2em] text-[#6B7280] group-hover:text-[#7DB0FF] transition-colors">
-                          {area.number}
-                        </span>
-                        <div
-                          className="w-10 h-10 rounded-xl flex items-center justify-center border border-white/10 bg-white/5 group-hover:scale-105 transition-transform"
-                          style={{ color: area.accent }}
-                        >
-                          <Icon size={18} />
-                        </div>
-                      </div>
-
-                      <h3 className="font-display font-bold text-[#F5F7FA] text-xl mb-3 group-hover:text-[#7DB0FF] transition-colors">
-                        {area.title}
-                      </h3>
-
-                      <p className="text-[#94A3B8] text-sm leading-relaxed">
-                        {area.description}
-                      </p>
+                  <div className="rounded-2xl p-7 sm:p-8 bg-[#0B0F17]/60 border border-white/[0.08] hover:border-white/20 transition-all duration-300 h-full group">
+                    <div className="flex items-center justify-between mb-6">
+                      <span className="text-xs font-mono text-[#6B7280]">
+                        {area.number}
+                      </span>
+                      <Icon size={18} style={{ color: area.accent }} />
                     </div>
 
-                    <div className="mt-8 pt-4 border-t border-white/[0.06] flex items-center gap-2 text-xs font-mono text-[#6B7280]">
-                      <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: area.accent }} />
-                      <span>Ecosystem Focus</span>
-                    </div>
+                    <h3 className="font-display font-semibold text-[#F8FAFC] text-xl mb-3">
+                      {area.title}
+                    </h3>
+
+                    <p className="text-[#94A3B8] text-sm leading-relaxed">
+                      {area.description}
+                    </p>
                   </div>
                 </Reveal>
               );
@@ -431,9 +376,9 @@ export default function AboutPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Product Portfolio"
-              title="Different Products. One Shared Vision."
-              description="QORVAYN brings together digital products with distinct purposes, identities, and audiences—connected by a shared commitment to useful, thoughtful technology."
+              eyebrow="04 / Ecosystem"
+              title="Different products. One shared vision."
+              description="QORVAYN brings together digital products with distinct purposes and audiences, connected by a shared commitment to useful, thoughtful technology."
               className="mb-16"
             />
           </Reveal>
@@ -445,7 +390,7 @@ export default function AboutPage() {
                   <div className="max-w-2xl">
                     <div className="flex flex-wrap items-center gap-3 mb-4">
                       <span
-                        className="text-[11px] font-mono font-semibold tracking-[0.15em] uppercase px-3 py-1 rounded-md bg-white/5 border border-white/10"
+                        className="text-[11px] font-mono font-medium tracking-[0.15em] uppercase px-3 py-1 rounded bg-white/5 border border-white/10"
                         style={{ color: product.accent }}
                       >
                         {product.status}
@@ -455,7 +400,7 @@ export default function AboutPage() {
                       </span>
                     </div>
 
-                    <h3 className="font-display font-extrabold text-[#F5F7FA] text-3xl sm:text-4xl mb-4 tracking-tight group-hover:text-[#7DB0FF] transition-colors">
+                    <h3 className="font-display font-bold text-[#F8FAFC] text-3xl sm:text-4xl mb-4 tracking-tight">
                       {product.name}
                     </h3>
 
@@ -473,14 +418,14 @@ export default function AboutPage() {
                     </Button>
                   </div>
 
-                  <div className="w-full lg:w-72 h-44 rounded-2xl bg-white/[0.02] border border-white/10 flex flex-col items-center justify-center relative overflow-hidden flex-shrink-0 group-hover:border-white/20 transition-colors">
+                  <div className="w-full lg:w-72 h-44 rounded-2xl bg-white/[0.02] border border-white/10 flex flex-col items-center justify-center relative overflow-hidden flex-shrink-0">
                     <div
-                      className="absolute inset-0 opacity-15 pointer-events-none transition-opacity group-hover:opacity-25"
+                      className="absolute inset-0 opacity-15 pointer-events-none"
                       style={{
                         background: `radial-gradient(circle at center, ${product.accent}, transparent 70%)`,
                       }}
                     />
-                    <Layers size={36} className="text-[#94A3B8]/60 mb-2 transition-transform group-hover:scale-110" />
+                    <Layers size={32} className="text-[#94A3B8]/60 mb-2" />
                     <span className="text-[11px] font-mono tracking-[0.2em] uppercase text-[#94A3B8]">
                       {product.name}
                     </span>
@@ -492,52 +437,38 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      {/* ── SECTION 07: OUR CORE VALUES ──────────────────── */}
+      {/* ── SECTION 07: OUR CORE VALUES (ARCHITECTURAL GRID) ── */}
       <section className="py-24 sm:py-32">
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Foundational Principles"
-              title="What Guides Us"
+              eyebrow="05 / Core Values"
+              title="What guides us."
               description="The principles behind the products we build and the decisions we make."
               className="mb-16"
             />
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-            {CORE_VALUES_LIST.map((val, i) => {
-              const Icon = val.icon;
-              return (
-                <Reveal key={val.number} delay={i * 0.05}>
-                  <div className="rounded-2xl p-7 sm:p-8 bg-[#0B0F17]/50 border border-white/[0.08] hover:border-white/20 transition-all duration-300 flex flex-col justify-between h-full group hover:shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
-                    <div>
-                      <div className="flex items-center justify-between mb-5">
-                        <span className="text-xs font-mono text-[#6B7280] tracking-widest uppercase">
-                          {val.number}
-                        </span>
-                        <div className="w-9 h-9 rounded-xl bg-[#4F8CFF]/10 border border-[#4F8CFF]/20 flex items-center justify-center text-[#4F8CFF]">
-                          <Icon size={16} />
-                        </div>
-                      </div>
-
-                      <h3 className="font-display font-bold text-[#F5F7FA] text-lg mb-2.5 group-hover:text-[#7DB0FF] transition-colors">
-                        {val.title}
-                      </h3>
-
-                      <p className="text-[#94A3B8] text-sm leading-relaxed">
-                        {val.description}
-                      </p>
-                    </div>
-
-                    <div className="mt-6 pt-4 border-t border-white/[0.05] flex items-center gap-2 text-xs font-mono text-[#6B7280]">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF]" />
-                      <span>Ethos Principle</span>
-                    </div>
-                  </div>
-                </Reveal>
-              );
-            })}
-          </div>
+          <Reveal delay={0.06}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border border-white/[0.08] rounded-3xl overflow-hidden bg-[#0B0F17]/50 divide-y sm:divide-y-0 divide-white/[0.08]">
+              {CORE_VALUES_LIST.map((val) => (
+                <div
+                  key={val.number}
+                  className="p-8 sm:p-10 border-white/[0.08] sm:border-b sm:odd:border-r lg:odd:border-r-0 lg:[&:nth-child(3n+1)]:border-r lg:[&:nth-child(3n+2)]:border-r lg:[&:nth-child(n+4)]:border-b-0 hover:bg-white/[0.02] transition-colors"
+                >
+                  <span className="text-xs font-mono text-[#4F8CFF] block mb-5">
+                    {val.number}
+                  </span>
+                  <h3 className="font-display font-semibold text-[#F8FAFC] text-xl mb-2.5 tracking-tight">
+                    {val.title}
+                  </h3>
+                  <p className="text-[#94A3B8] text-sm leading-relaxed">
+                    {val.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
         </Container>
       </section>
 
@@ -545,24 +476,16 @@ export default function AboutPage() {
       <section className="py-24 sm:py-32 bg-[#0B0F17] border-y border-white/5">
         <Container size="md">
           <Reveal>
-            <div className="text-center max-w-2xl mx-auto mb-16">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF]" />
-                <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
-                  Our Story
-                </span>
-              </div>
-              <h2 className="font-display font-extrabold text-[#F5F7FA] text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">
-                Where It Started
-              </h2>
-              <p className="text-lg font-mono text-[#7DB0FF]">
-                An Idea With a Long-Term Vision.
-              </p>
-            </div>
+            <SectionHeading
+              eyebrow="06 / Our Story"
+              title="Where it started."
+              description="An idea with a long-term vision."
+              className="mb-14"
+            />
           </Reveal>
 
           <Reveal delay={0.08}>
-            <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D] border border-white/10 relative overflow-hidden space-y-6 text-[#94A3B8] text-base sm:text-lg leading-relaxed shadow-[0_12px_40px_rgba(0,0,0,0.4)]">
+            <div className="rounded-3xl p-8 sm:p-12 bg-[#07090D] border border-white/10 relative overflow-hidden space-y-6 text-[#94A3B8] text-base sm:text-lg leading-relaxed">
               <p>
                 QORVAYN began on 10 March 2026 with a simple ambition: to build meaningful technology for the future.
               </p>
@@ -599,12 +522,6 @@ export default function AboutPage() {
                 </Link>
                 .
               </p>
-
-              <div className="pt-6 mt-6 border-t border-white/10">
-                <p className="font-display font-bold text-xl text-[#F5F7FA]">
-                  &ldquo;We are building with purpose—and looking ahead.&rdquo;
-                </p>
-              </div>
             </div>
           </Reveal>
         </Container>
@@ -616,14 +533,14 @@ export default function AboutPage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
               <div>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-4">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF]" />
-                  <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
-                    Leadership & Collective
+                <div className="inline-flex items-center gap-2.5 mb-4">
+                  <span className="w-4 h-[1px] bg-[#4F8CFF]/70" aria-hidden="true" />
+                  <span className="text-[11px] font-mono font-medium tracking-[0.18em] uppercase text-[#94A3B8]">
+                    07 / Team
                   </span>
                 </div>
-                <h2 className="font-display font-extrabold text-[#F5F7FA] text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-                  The People Behind QORVAYN
+                <h2 className="font-display font-semibold text-[#F8FAFC] text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em]">
+                  The people behind QORVAYN.
                 </h2>
                 <p className="text-[#94A3B8] text-base sm:text-lg max-w-xl mt-3">
                   QORVAYN is built through collaboration across product development, design, business, and operations.
@@ -655,8 +572,8 @@ export default function AboutPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Engineering & Design Process"
-              title="Thoughtful by Design. Built Step by Step."
+              eyebrow="08 / How We Work"
+              title="Thoughtful by design. Built step by step."
               description="We believe meaningful digital products are built through exploration, collaboration, and continuous improvement."
               className="mb-16"
             />
@@ -665,27 +582,18 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {PROCESS_STEPS.map((p, i) => (
               <Reveal key={p.step} delay={i * 0.06}>
-                <div className="rounded-2xl p-6 bg-[#07090D] border border-white/[0.08] hover:border-[#4F8CFF]/30 transition-all duration-300 flex flex-col justify-between h-full group">
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      <span className="text-xs font-mono font-bold tracking-[0.2em] text-[#4F8CFF]">
-                        {p.step}
-                      </span>
-                      <span className="w-2 h-2 rounded-full bg-white/10 group-hover:bg-[#4F8CFF] transition-colors" />
-                    </div>
+                <div className="rounded-2xl p-6 bg-[#07090D] border border-white/[0.08] h-full">
+                  <span className="text-xs font-mono text-[#4F8CFF] block mb-4">
+                    {p.step}
+                  </span>
 
-                    <h3 className="font-display font-bold text-[#F5F7FA] text-lg mb-2 group-hover:text-[#7DB0FF] transition-colors">
-                      {p.title}
-                    </h3>
+                  <h3 className="font-display font-semibold text-[#F8FAFC] text-lg mb-2">
+                    {p.title}
+                  </h3>
 
-                    <p className="text-[#94A3B8] text-xs leading-relaxed">
-                      {p.description}
-                    </p>
-                  </div>
-
-                  <div className="mt-6 pt-3 border-t border-white/[0.05] text-[10px] font-mono text-[#6B7280] uppercase">
-                    Stage 0{i + 1}
-                  </div>
+                  <p className="text-[#94A3B8] text-xs leading-relaxed">
+                    {p.description}
+                  </p>
                 </div>
               </Reveal>
             ))}
@@ -693,55 +601,13 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      {/* ── SECTION 11: LOOKING AHEAD ────────────────────── */}
-      <section className="py-24 sm:py-32 bg-[#07090D]">
-        <Container size="md">
-          <Reveal>
-            <div className="text-center max-w-2xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF] animate-pulse" />
-                <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
-                  Trajectory & Future
-                </span>
-              </div>
-
-              <h2 className="font-display font-extrabold text-[#F5F7FA] text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-8">
-                We’re Just Getting Started.
-              </h2>
-
-              <div className="space-y-6 text-[#94A3B8] text-base sm:text-lg leading-relaxed text-left sm:text-center">
-                <p>
-                  QORVAYN is an evolving technology company with ambitions that extend beyond its current products.
-                </p>
-                <p>
-                  As we grow, we intend to explore new technologies, develop new products, and expand the possibilities of our ecosystem.
-                </p>
-                <p>
-                  Our focus remains on building with purpose, learning through development, and creating technology that can make a meaningful difference in people’s digital lives.
-                </p>
-              </div>
-
-              <div className="mt-12 p-6 sm:p-8 rounded-2xl bg-[#0B0F17] border border-white/10">
-                <p className="font-display font-bold text-[#F5F7FA] text-xl sm:text-2xl leading-snug text-center">
-                  &ldquo;The future is not something we simply wait for. It’s something we build.&rdquo;
-                </p>
-              </div>
-            </div>
-          </Reveal>
-        </Container>
-      </section>
-
-      {/* ── SECTION 12: FINAL CTA ────────────────────────── */}
-      <section className="py-20 sm:py-28 bg-[#0B0F17] border-t border-white/5">
+      {/* ── SECTION 11: FINAL CTA ────────────────────────── */}
+      <section className="py-20 sm:py-28 bg-[#07090D]">
         <Container size="md">
           <Reveal>
             <div className="text-center">
-              <div className="w-14 h-14 rounded-2xl bg-[#4F8CFF]/10 border border-[#4F8CFF]/20 flex items-center justify-center mx-auto text-[#4F8CFF] mb-6">
-                <Compass size={28} />
-              </div>
-
-              <h2 className="font-display font-extrabold text-[#F5F7FA] text-3xl sm:text-5xl tracking-tight mb-4">
-                Discover What We’re Building.
+              <h2 className="font-display font-semibold text-[#F8FAFC] text-3xl sm:text-5xl tracking-[-0.03em] mb-4">
+                Discover what we’re building.
               </h2>
 
               <p className="text-[#94A3B8] text-base sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">

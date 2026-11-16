@@ -26,20 +26,20 @@ export function PageHero({
   return (
     <section
       className={cn(
-        'relative min-h-[58vh] flex items-center overflow-hidden pt-24 pb-16',
+        'relative min-h-[58vh] flex items-center overflow-hidden pt-28 pb-16',
         className
       )}
     >
       {/* Background radial gradients */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#07090D] via-[#0B0F17] to-[#07090D] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(79,140,255,0.08)_0%,transparent_60%)] pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(79,140,255,0.07)_0%,transparent_60%)] pointer-events-none" />
 
       {/* Dynamic WebGL Shader Layer */}
       {effectivePreset && (
         <ShaderBackground
           preset={effectivePreset}
-          intensity={0.75}
-          className="opacity-55"
+          intensity={0.7}
+          className="opacity-50"
         />
       )}
 
@@ -57,15 +57,15 @@ export function PageHero({
       <Container className="relative z-10">
         <div className="max-w-3xl">
           {eyebrow && (
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF] animate-pulse" />
-              <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
+            <div className="inline-flex items-center gap-3 mb-6">
+              <span className="w-6 h-[1px] bg-[#4F8CFF]" aria-hidden="true" />
+              <span className="text-[11px] font-mono font-medium tracking-[0.2em] uppercase text-[#94A3B8]">
                 {eyebrow}
               </span>
             </div>
           )}
 
-          <h1 className="font-display font-extrabold text-[#F5F7FA] text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.06] tracking-tight mb-6">
+          <h1 className="font-display font-bold text-[#F8FAFC] text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] tracking-[-0.035em] mb-6">
             {title}
           </h1>
 

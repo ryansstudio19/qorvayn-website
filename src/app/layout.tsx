@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
+import { Bricolage_Grotesque, Inter, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import { Navbar } from '@/components/layout/navbar';
 import { Footer } from '@/components/layout/footer';
@@ -10,13 +10,14 @@ import { JsonLd } from '@/components/seo/json-ld';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
-const spaceGrotesk = Space_Grotesk({
+const displayFont = Bricolage_Grotesque({
   subsets: ['latin'],
   variable: '--font-space-grotesk',
+  weight: ['500', '600', '700', '800'],
   display: 'swap',
 });
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+const sansFont = Inter({
   subsets: ['latin'],
   variable: '--font-sans',
   display: 'swap',
@@ -39,7 +40,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable}`}
+      className={`${displayFont.variable} ${sansFont.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         <JsonLd data={siteJsonLd} />
