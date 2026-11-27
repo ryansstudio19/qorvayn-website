@@ -220,7 +220,7 @@ export default function AboutPage() {
               <Reveal delay={0.08}>
                 <div className="space-y-6 text-[#94A3B8] text-base sm:text-lg leading-relaxed">
                   <p>
-                    QORVAYN is an independent technology company founded in Bangladesh on 10 March 2026 by Ryan Zannah alongside co-founders Adelia Maharani and Siyami Muntaha Saba.
+                    QORVAYN is an independent technology company founded in Bangladesh on 10 March 2026 by Ryan Zannah alongside co-founder Siyami Muntaha Saba.
                   </p>
                   <p>
                     We are building a growing ecosystem of digital products across intelligent software, creative platforms, and digital commerce.
@@ -252,8 +252,8 @@ export default function AboutPage() {
                       <span className="text-[#F5F7FA] font-medium">Ryan Zannah</span>
                     </div>
                     <div className="py-3.5 flex items-center justify-between gap-4">
-                      <span className="text-[#6B7280] font-mono text-xs uppercase shrink-0">Co-Founders</span>
-                      <span className="text-[#F5F7FA] font-medium text-right text-xs sm:text-sm">Adelia Maharani · Siyami Muntaha Saba</span>
+                      <span className="text-[#6B7280] font-mono text-xs uppercase shrink-0">Co-Founder</span>
+                      <span className="text-[#F5F7FA] font-medium text-right text-xs sm:text-sm">Siyami Muntaha Saba</span>
                     </div>
                     <div className="py-3.5 flex items-center justify-between">
                       <span className="text-[#6B7280] font-mono text-xs uppercase">Founded</span>
@@ -490,7 +490,7 @@ export default function AboutPage() {
                 QORVAYN began on 10 March 2026 with a simple ambition: to build meaningful technology for the future.
               </p>
               <p>
-                Founded by Ryan Zannah alongside co-founders Adelia Maharani and Siyami Muntaha Saba, QORVAYN is growing into a technology ecosystem focused on intelligent software, creative digital experiences, and products designed around real human needs.
+                Founded by Ryan Zannah alongside co-founder Siyami Muntaha Saba, QORVAYN is growing into a technology ecosystem focused on intelligent software, creative digital experiences, and products designed around real human needs.
               </p>
               <p>
                 QORVAYN currently follows a remote-first approach. While the team primarily works remotely, members occasionally meet in person at a private location to collaborate, plan, and work together.

@@ -43,7 +43,7 @@ export default function TeamPage() {
             </p>
           </Reveal>
 
-          {/* Leadership Tier (Founders: Ryan Zannah, Adelia Maharani, Siyami Muntaha Saba) */}
+          {/* Leadership Tier (Founders: Ryan Zannah, Siyami Muntaha Saba) */}
           <div className="mb-14 sm:mb-20">
             <Reveal>
               <div className="flex items-center gap-3 mb-8 pb-3 border-b border-white/10">
@@ -54,7 +54,7 @@ export default function TeamPage() {
               </div>
             </Reveal>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 max-w-4xl">
               {leadership.map((member, i) => (
                 <TeamCard
                   key={member.id}

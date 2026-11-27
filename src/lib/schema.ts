@@ -53,11 +53,6 @@ export const organizationSchema = {
     },
     {
       '@type': 'Person',
-      name: 'Adelia Maharani',
-      jobTitle: 'Co-Founder / Brand & Creative Direction',
-    },
-    {
-      '@type': 'Person',
       name: 'Siyami Muntaha Saba',
       jobTitle: 'Co-Founder & Head of Design',
     },

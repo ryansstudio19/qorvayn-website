@@ -91,7 +91,7 @@ export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
     badge: 'Genesis',
     title: 'Founding of QORVAYN',
     description:
-      'QORVAYN was officially founded on 10 March 2026 by Ryan Zannah alongside co-founders Adelia Maharani and Siyami Muntaha Saba in Bangladesh with a simple ambition: to build meaningful, human-centered technology for the future.',
+      'QORVAYN was officially founded on 10 March 2026 by Ryan Zannah alongside co-founder Siyami Muntaha Saba in Bangladesh with a simple ambition: to build meaningful, human-centered technology for the future.',
     category: 'Foundation',
     categoryColor: '#A78BFA',
     highlights: [
