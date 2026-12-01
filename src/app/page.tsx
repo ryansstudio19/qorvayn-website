@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/metadata';
 import { PAGE_SEO } from '@/data/seo';
+import { FaqPageJsonLd, type FaqItem } from '@/components/seo/json-ld';
 import { Container } from '@/components/ui/container';
 import { Button } from '@/components/ui/button';
 import { SectionHeading } from '@/components/ui/section-heading';
@@ -14,9 +15,43 @@ import { ArrowRight, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.home);
 
+const HOME_FAQS: FaqItem[] = [
+  {
+    question: 'What is QORVAYN?',
+    answer:
+      'QORVAYN is an independent, remote-first technology company founded on 10 March 2026 in Bangladesh by Ryan Zannah alongside co-founder Siyami Muntaha Saba. QORVAYN builds intelligent digital products designed to make technology more useful, accessible, creative, and human-centered.',
+  },
+  {
+    question: 'What products are part of the QORVAYN ecosystem?',
+    answer:
+      'The QORVAYN ecosystem currently includes four products: RYNEKA, an AI Operating System product vision; eSkypixx, an AI-powered visual and social platform vision for sky and nature photography; GoalWear, a football jersey and streetwear e-commerce brand; and Orbyn, a private shared space in live beta for couples who live apart. Additional products are in development.',
+  },
+  {
+    question: 'What is Orbyn?',
+    answer:
+      'Orbyn is a private shared space by QORVAYN for two people in a relationship who live apart. Available as a free live beta web app at orbyn-drab.vercel.app, each space is limited to two adults and offers shared rooms for dual local times, daily questions, voice notes, private memories, sealed letters, live presence, and a side-by-side Live Photobooth with on-device background removal.',
+  },
+  {
+    question: 'What is GoalWear?',
+    answer:
+      'GoalWear is QORVAYN’s football jersey and football streetwear e-commerce brand in Bangladesh. Available at goalwear.online, GoalWear features matchday player-edition and fan-edition club kits, national team jerseys, streetwear drops, and an interactive 3D kit visualizer for inspecting details before ordering.',
+  },
+  {
+    question: 'What is QORVAYN’s mission?',
+    answer:
+      'QORVAYN’s mission is to build powerful, accessible, and human-centered technology that helps people think, create, work, and live better in the digital world. Guided by innovation, accessibility, privacy, craftsmanship, and long-term thinking, the company is working toward a cohesive global technology ecosystem.',
+  },
+  {
+    question: 'How can visitors learn more or get started?',
+    answer:
+      'Visitors can explore all ecosystem products on the Products page, open Orbyn’s live beta or browse GoalWear directly from their product pages, follow milestones in the public Changelog, or reach out to the team via the Contact page or by emailing theqorvayn@gmail.com.',
+  },
+];
+
 export default function HomePage() {
   return (
     <>
+      <FaqPageJsonLd items={HOME_FAQS} />
       {/* ── 1. CINEMATIC HERO SECTION ───────────────────────── */}
       <section className="relative min-h-[94vh] flex items-center overflow-hidden pt-24 pb-16">
         <div className="absolute inset-0 bg-gradient-to-br from-[#07090D] via-[#0B0F17] to-[#07090D] pointer-events-none" />
@@ -297,7 +332,41 @@ export default function HomePage() {
 
       <div className="section-divider" />
 
-      {/* ── 7. FINAL CTA ────────────────────────────────────── */}
+      {/* ── 7. FREQUENTLY ASKED QUESTIONS ───────────────────── */}
+      <section id="faq" aria-label="Frequently Asked Questions" className="py-24 sm:py-32 bg-[#090C12]">
+        <Container size="md">
+          <SectionHeading
+            eyebrow="06 / FAQ"
+            title="Frequently Asked Questions"
+            description="Clear answers about QORVAYN, our product ecosystem, and how to explore what we are building."
+            className="mb-14 sm:mb-16"
+          />
+
+          <div className="rounded-3xl border border-white/[0.08] bg-[#0B0F17]/70 divide-y divide-white/[0.08] overflow-hidden">
+            {HOME_FAQS.map((faq, i) => (
+              <div key={faq.question} className="p-6 sm:p-8 lg:p-9">
+                <div className="flex items-start gap-4 sm:gap-5">
+                  <span className="text-xs font-mono text-[#4F8CFF] pt-1 shrink-0" aria-hidden="true">
+                    0{i + 1}
+                  </span>
+                  <div className="min-w-0">
+                    <h3 className="font-display font-semibold text-[#F8FAFC] text-lg sm:text-xl leading-snug mb-2.5 tracking-tight">
+                      {faq.question}
+                    </h3>
+                    <p className="text-[#94A3B8] text-sm sm:text-base leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <div className="section-divider" />
+
+      {/* ── 8. FINAL CTA ────────────────────────────────────── */}
       <section className="py-28 sm:py-36 bg-[#0B0F17] relative">
         <Container size="md">
           <Reveal>

@@ -29,8 +29,7 @@ export function Footer() {
               <div className="relative w-9 h-9 sm:w-10 sm:h-10 shrink-0 flex items-center justify-center">
                 <Image
                   src="/qorvayn-logo.png"
-                  alt=""
-                  aria-hidden="true"
+                  alt="QORVAYN logo"
                   width={80}
                   height={80}
                   sizes="40px"
