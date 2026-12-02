@@ -93,6 +93,7 @@ const nextConfig: NextConfig = {
       { source: '/skypics', destination: '/products/skypics', permanent: true },
       { source: '/goalwear', destination: '/products/goalwear', permanent: true },
       { source: '/orbyn', destination: '/products/orbyn', permanent: true },
+      { source: '/snowvayn', destination: '/products/snowvayn', permanent: true },
       { source: '/updates', destination: '/changelog', permanent: true },
     ];
   },

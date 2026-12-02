@@ -75,10 +75,10 @@ export async function renderOgImage({ eyebrow, title, subtitle, accent }: OgOpti
 export const OG_PAGES = {
   home: {
     eyebrow: 'HUMAN-CENTERED TECHNOLOGY',
-    title: 'RYNEKA, eSkypixx, GoalWear & Orbyn',
+    title: 'RYNEKA, eSkypixx, GoalWear, Orbyn & SnowVayn',
     subtitle: 'Remote-first. Founded 10 March 2026 in Bangladesh.',
     accent: '#4F8CFF',
-    alt: 'QORVAYN: RYNEKA, eSkypixx, GoalWear and Orbyn',
+    alt: 'QORVAYN: RYNEKA, eSkypixx, GoalWear, Orbyn and SnowVayn',
   },
   ryneka: {
     eyebrow: 'QORVAYN PRODUCT',
@@ -107,5 +107,12 @@ export const OG_PAGES = {
     subtitle: 'A private shared space for two people apart, with live presence and a side-by-side Photobooth.',
     accent: '#F43F5E',
     alt: 'Orbyn, a private shared space for couples apart by QORVAYN',
+  },
+  snowvayn: {
+    eyebrow: 'QORVAYN BRAND · LIVE STORE',
+    title: 'SnowVayn',
+    subtitle: 'Cold outside. Calm inside. Small-batch winter hoodies, half-zips, sweatshirts, and waffle henleys.',
+    accent: '#F5B82E',
+    alt: 'SnowVayn, winter streetwear and apparel brand by QORVAYN',
   },
 } as const;

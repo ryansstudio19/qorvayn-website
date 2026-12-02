@@ -107,6 +107,16 @@ const ECOSYSTEM_PRODUCTS = [
     href: '/products/orbyn',
     accent: '#F43F5E',
   },
+  {
+    id: 'snowvayn',
+    name: 'SnowVayn',
+    tagline: 'Cold outside. Calm inside.',
+    status: 'Live Store',
+    description:
+      'SnowVayn is a small-batch winter streetwear and apparel brand in Bangladesh featuring hoodies, heritage half-zips, sweatshirts, waffle henleys, unretouched real fabric photography, and a 3D Studio rail.',
+    href: '/products/snowvayn',
+    accent: '#F5B82E',
+  },
 ];
 
 const CORE_VALUES_LIST = [
@@ -507,6 +517,10 @@ export default function AboutPage() {
                 , digital commerce through{' '}
                 <Link href="/products/goalwear" className="text-[#7DB0FF] hover:underline underline-offset-4">
                   GoalWear football jerseys and streetwear
+                </Link>{' '}
+                and{' '}
+                <Link href="/products/snowvayn" className="text-[#FCD34D] hover:underline underline-offset-4">
+                  SnowVayn winter apparel
                 </Link>
                 , and private human connection through{' '}
                 <Link href="/products/orbyn" className="text-[#FB7185] hover:underline underline-offset-4">

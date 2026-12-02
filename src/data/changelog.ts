@@ -12,10 +12,27 @@ export interface ChangelogEntry {
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
   {
+    id: 'snowvayn-winter-storefront-launch',
+    version: 'v1.4.0',
+    date: '2 December 2026',
+    badge: 'Latest Release',
+    title: 'SnowVayn Live Store — Winter Streetwear & 3D Studio Rail',
+    description:
+      'Added SnowVayn (snowvayn.shop) to the QORVAYN product ecosystem: a small-batch winter streetwear and apparel brand in Bangladesh featuring four winter lines, unretouched real fabric photos, bilingual EN / বাংলা support, and an interactive 3D Studio rail.',
+    category: 'Ecosystem',
+    categoryColor: '#F5B82E',
+    highlights: [
+      'Launched SnowVayn live storefront (snowvayn.shop) across Hoodies, Heritage Half-Zips, Sweatshirts, and Waffle Henleys',
+      'Built SnowVayn Studio (snowvayn.shop/studio) interactive 3D garment rail alongside real unretouched fabric photography',
+      'Delivered native English & বাংলা localization, inch measurement charts, and nationwide Cash on Delivery across all 64 districts in Bangladesh',
+      'Added dedicated /products/snowvayn ecosystem page with custom 3D faceted winter visual, Brand JSON-LD, and FAQ structured data',
+    ],
+  },
+  {
     id: 'orbyn-live-beta-launch',
     version: 'v1.3.0',
     date: '12 November 2026',
-    badge: 'Latest Release',
+    badge: 'Product Launch',
     title: 'Orbyn Live Beta — Private Shared Space for Couples Apart',
     description:
       'Introduced Orbyn into the QORVAYN product ecosystem: a private, installable web app for two people in a long-distance relationship, featuring real-time room presence, nine shared rooms, and a live side-by-side Photobooth.',

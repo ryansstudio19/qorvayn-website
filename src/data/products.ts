@@ -1,4 +1,4 @@
-export type ProductId = 'ryneka' | 'skypics' | 'goalwear' | 'orbyn';
+export type ProductId = 'ryneka' | 'skypics' | 'goalwear' | 'orbyn' | 'snowvayn';
 
 export interface ConceptCard {
   title: string;
@@ -134,5 +134,34 @@ export const PRODUCTS: Product[] = [
       },
     ],
     principles: ['privacy', 'human-centered', 'craftsmanship'],
+  },
+  {
+    id: 'snowvayn',
+    name: 'SnowVayn',
+    tagline: 'Cold outside. Calm inside.',
+    description:
+      'A small-batch winter streetwear and apparel brand in Bangladesh offering hoodies, heritage half-zips, sweatshirts, waffle henleys, real fabric photography, and a 3D Studio rail.',
+    href: '/products/snowvayn',
+    accent: '#F5B82E',
+    accentLight: '#FCD34D',
+    status: 'Live store',
+    conceptCards: [
+      {
+        title: 'Four Winter Lines',
+        description:
+          'Small-batch drops across Hoodies, Heritage Half-Zips, Sweatshirts, and Waffle Henleys with clear inch sizing and per-size inventory.',
+      },
+      {
+        title: 'SnowVayn Studio 3D',
+        description:
+          'An interactive 3D garment rail allowing shoppers to walk the winter drop visually alongside unretouched real fabric close-up photos.',
+      },
+      {
+        title: 'Bilingual Local Commerce',
+        description:
+          'Built for Bangladesh in English and বাংলা with transparent Cash on Delivery across all 64 districts, mobile payments, and order tracking.',
+      },
+    ],
+    principles: ['craftsmanship', 'accessibility', 'human-centered'],
   },
 ];

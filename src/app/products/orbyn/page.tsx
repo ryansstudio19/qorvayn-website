@@ -666,6 +666,9 @@ export default function OrbynPage() {
               <Link href="/products/goalwear" className="hover:text-white transition-colors">
                 GoalWear Football Streetwear →
               </Link>
+              <Link href="/products/snowvayn" className="hover:text-white transition-colors">
+                SnowVayn Winter Apparel →
+              </Link>
             </div>
           </Reveal>
         </Container>

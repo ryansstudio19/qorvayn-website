@@ -288,6 +288,70 @@ function OrbynVisual() {
   );
 }
 
+function SnowvaynVisual() {
+  const groupRef = useRef<THREE.Group>(null);
+  const crystalRef = useRef<THREE.Mesh>(null);
+  const outerRingRef = useRef<THREE.Mesh>(null);
+  const sparkRef = useRef<THREE.Mesh>(null);
+
+  useFrame(({ clock }) => {
+    const t = clock.getElapsedTime();
+    if (groupRef.current) {
+      groupRef.current.rotation.y = t * 0.1;
+      groupRef.current.position.y = Math.sin(t * 0.35) * 0.04;
+    }
+    if (crystalRef.current) {
+      crystalRef.current.rotation.x = Math.sin(t * 0.22) * 0.2;
+      crystalRef.current.rotation.y = t * 0.28;
+    }
+    if (outerRingRef.current) {
+      outerRingRef.current.rotation.z = -t * 0.12;
+    }
+    if (sparkRef.current) {
+      const angle = t * 0.65;
+      sparkRef.current.position.set(
+        Math.cos(angle) * 1.38,
+        Math.sin(angle * 0.7) * 0.3,
+        Math.sin(angle) * 1.38
+      );
+    }
+  });
+
+  return (
+    <group ref={groupRef}>
+      {/* Faceted Winter Octahedron Wireframe */}
+      <mesh ref={crystalRef}>
+        <octahedronGeometry args={[0.78, 0]} />
+        <meshBasicMaterial color="#F1F4F9" wireframe transparent opacity={0.5} />
+      </mesh>
+
+      {/* Warm Inner Amber Hearth Core */}
+      <mesh>
+        <octahedronGeometry args={[0.38, 0]} />
+        <meshBasicMaterial color="#F5B82E" transparent opacity={0.28} />
+      </mesh>
+
+      {/* Chamfered-feel Octagonal Gold Orbit Ring */}
+      <mesh ref={outerRingRef} rotation={[1.15, 0.25, 0]}>
+        <ringGeometry args={[1.34, 1.37, 8]} />
+        <meshBasicMaterial color="#F5B82E" transparent opacity={0.72} />
+      </mesh>
+
+      {/* Crisp Ice-White Secondary Halo */}
+      <mesh rotation={[0.75, -0.35, 0.2]}>
+        <ringGeometry args={[1.58, 1.595, 8]} />
+        <meshBasicMaterial color="#F1F4F9" transparent opacity={0.28} />
+      </mesh>
+
+      {/* Orbiting Amber Beacon */}
+      <mesh ref={sparkRef}>
+        <sphereGeometry args={[0.04, 16, 16]} />
+        <meshBasicMaterial color="#F5B82E" transparent opacity={0.95} />
+      </mesh>
+    </group>
+  );
+}
+
 export function ProductSceneCanvas({
   variant,
   isMobile,
@@ -307,6 +371,7 @@ export function ProductSceneCanvas({
         {variant === 'skypics' && <SkypicsVisual />}
         {variant === 'goalwear' && <GoalwearVisual />}
         {variant === 'orbyn' && <OrbynVisual />}
+        {variant === 'snowvayn' && <SnowvaynVisual />}
       </Canvas>
     </div>
   );

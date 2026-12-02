@@ -24,7 +24,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     question: 'What products are part of the QORVAYN ecosystem?',
     answer:
-      'The QORVAYN ecosystem currently includes four products: RYNEKA, an AI Operating System product vision; eSkypixx, an AI-powered visual and social platform vision for sky and nature photography; GoalWear, a football jersey and streetwear e-commerce brand; and Orbyn, a private shared space in live beta for couples who live apart. Additional products are in development.',
+      'The QORVAYN ecosystem currently includes five products: RYNEKA, an AI Operating System product vision; eSkypixx, an AI-powered visual and social platform vision for sky and nature photography; GoalWear, a football jersey and streetwear e-commerce brand; Orbyn, a private shared space in live beta for couples who live apart; and SnowVayn, a live winter streetwear and apparel store in Bangladesh. Additional products are in development.',
   },
   {
     question: 'What is Orbyn?',
@@ -44,7 +44,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     question: 'How can visitors learn more or get started?',
     answer:
-      'Visitors can explore all ecosystem products on the Products page, open Orbyn’s live beta or browse GoalWear directly from their product pages, follow milestones in the public Changelog, or reach out to the team via the Contact page or by emailing theqorvayn@gmail.com.',
+      'Visitors can explore all ecosystem products on the Products page, open Orbyn’s live beta or browse GoalWear and SnowVayn directly from their product pages, follow milestones in the public Changelog, or reach out to the team via the Contact page or by emailing theqorvayn@gmail.com.',
   },
 ];
 
@@ -124,13 +124,19 @@ export default function HomePage() {
             />
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 card-perspective">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:gap-8 card-perspective">
             {PRODUCTS.map((product, i) => (
               <GlassCard
                 key={product.id}
                 delay={i * 0.08}
                 tilt={true}
-                className="flex flex-col h-full group"
+                className={`flex flex-col h-full group ${
+                  i < 3
+                    ? 'lg:col-span-2'
+                    : i === PRODUCTS.length - 1 && PRODUCTS.length % 2 === 1
+                      ? 'md:col-span-2 lg:col-span-3'
+                      : 'lg:col-span-3'
+                }`}
               >
                 <div className="flex items-center justify-between mb-6">
                   <span
@@ -292,6 +298,10 @@ export default function HomePage() {
                   , and{' '}
                   <Link href="/products/orbyn" className="text-[#FB7185] hover:underline underline-offset-4">
                     Orbyn for couples apart
+                  </Link>
+                  , and{' '}
+                  <Link href="/products/snowvayn" className="text-[#FCD34D] hover:underline underline-offset-4">
+                    SnowVayn winter apparel
                   </Link>{' '}
                   with the{' '}
                   <Link href="/team" className="text-[#7DB0FF] hover:underline underline-offset-4">

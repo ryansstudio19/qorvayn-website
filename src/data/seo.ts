@@ -17,10 +17,10 @@ export interface PageSeo {
 export const PAGE_SEO = {
   home: {
     path: '/',
-    title: 'QORVAYN | RYNEKA, eSkypixx, GoalWear & Orbyn',
+    title: 'QORVAYN | RYNEKA, eSkypixx, GoalWear, Orbyn & SnowVayn',
     absoluteTitle: true,
     description:
-      'QORVAYN is a remote-first technology company from Bangladesh building RYNEKA, eSkypixx, GoalWear, and Orbyn—human-centered digital products.',
+      'QORVAYN is a remote-first technology company from Bangladesh building RYNEKA, eSkypixx, GoalWear, Orbyn, and SnowVayn—human-centered digital products.',
   },
   about: {
     path: '/about',
@@ -30,9 +30,9 @@ export const PAGE_SEO = {
   },
   products: {
     path: '/products',
-    title: 'Products: RYNEKA, eSkypixx, GoalWear and Orbyn',
+    title: 'Products: RYNEKA, eSkypixx, GoalWear, Orbyn & SnowVayn',
     description:
-      'Explore the QORVAYN product ecosystem: RYNEKA AI OS, eSkypixx visual platform, GoalWear football streetwear, and Orbyn for long-distance couples.',
+      'Explore the QORVAYN product ecosystem: RYNEKA AI OS, eSkypixx visual platform, GoalWear football streetwear, Orbyn for couples, and SnowVayn winter wear.',
   },
   ryneka: {
     path: '/products/ryneka',
@@ -58,6 +58,12 @@ export const PAGE_SEO = {
     description:
       'Orbyn is a private shared space by QORVAYN for couples in long-distance relationships, featuring live presence, shared rooms, and a live side-by-side Photobooth.',
   },
+  snowvayn: {
+    path: '/products/snowvayn',
+    title: 'SnowVayn: Winter Streetwear & 3D Studio Storefront',
+    description:
+      'SnowVayn is QORVAYN’s winter streetwear brand in Bangladesh featuring hoodies, half-zips, sweatshirts, waffle henleys, real fabric photos, and a 3D Studio rail.',
+  },
   team: {
     path: '/team',
     title: 'Meet the Team: Founders and Core Members',
@@ -74,7 +80,7 @@ export const PAGE_SEO = {
     path: '/changelog',
     title: 'Changelog: Product Updates and Release Notes',
     description:
-      'Follow the progress of QORVAYN and its products. A public changelog of updates, releases and milestones across RYNEKA, eSkypixx, GoalWear, Orbyn and our website.',
+      'Follow the progress of QORVAYN and its products. A public changelog of updates, releases and milestones across RYNEKA, eSkypixx, GoalWear, Orbyn and SnowVayn.',
   },
   contact: {
     path: '/contact',
@@ -106,7 +112,7 @@ export const PAGE_SEO = {
     path: '/blog',
     title: 'Blog: Engineering Notes and Ecosystem Dispatches',
     description:
-      'Read engineering articles, product architecture notes and ecosystem updates from QORVAYN covering RYNEKA, eSkypixx, GoalWear and Orbyn.',
+      'Read engineering articles, product architecture notes and ecosystem updates from QORVAYN covering RYNEKA, eSkypixx, GoalWear, Orbyn and SnowVayn.',
     noindex: true,
   },
 } as const satisfies Record<string, PageSeo>;

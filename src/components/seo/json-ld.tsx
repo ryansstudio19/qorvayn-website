@@ -5,6 +5,7 @@ import {
   softwareApplicationSchema,
   goalwearBrandSchema,
   goalwearProductsSchema,
+  snowvaynBrandSchema,
   faqPageSchema,
   articleSchema,
   type BreadcrumbItem,
@@ -36,6 +37,10 @@ export function SoftwareApplicationJsonLd(props: SoftwareAppInput) {
 
 export function BrandJsonLd() {
   return <JsonLd data={goalwearBrandSchema()} />;
+}
+
+export function SnowvaynBrandJsonLd() {
+  return <JsonLd data={snowvaynBrandSchema()} />;
 }
 
 /** Product + Offer for the GoalWear drops listed (with visible prices) on the page. */

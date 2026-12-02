@@ -195,6 +195,24 @@ export function goalwearProductsSchema() {
   };
 }
 
+// ── SnowVayn ───────────────────────────────────────────────────
+const SNOWVAYN_PATH = '/products/snowvayn';
+const SNOWVAYN_STORE = 'https://snowvayn.shop';
+const SNOWVAYN_BRAND_ID = `${absoluteUrl(SNOWVAYN_PATH)}#brand`;
+
+export function snowvaynBrandSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Brand',
+    '@id': SNOWVAYN_BRAND_ID,
+    name: 'SnowVayn',
+    description:
+      'SnowVayn is a winter streetwear and apparel brand within the QORVAYN ecosystem in Bangladesh.',
+    url: absoluteUrl(SNOWVAYN_PATH),
+    sameAs: [SNOWVAYN_STORE],
+  };
+}
+
 // ── FAQPage (only render where a visible FAQ section exists) ───
 export interface FaqItem {
   question: string;
