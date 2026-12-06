@@ -21,6 +21,7 @@ const LAST_MODIFIED: Record<string, string> = {
   '/team': '2026-11-27',
   '/future': '2026-11-17',
   '/changelog': '2026-12-02',
+  '/blog': '2026-12-06',
   '/contact': '2026-11-04',
   '/privacy': '2026-11-04',
   '/terms': '2026-11-17',

@@ -226,11 +226,11 @@ export default function RynekaPage() {
               <span>Back to QORVAYN</span>
             </Link>
 
-            {/* Product Status Chip */}
+            {/* Product Eyebrow */}
             <Reveal>
-              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-md mb-6">
-                <span className="w-2 h-2 rounded-full bg-[#00E5FF] shadow-[0_0_10px_rgba(0,229,255,0.8)] animate-pulse" />
-                <span className="text-[11px] font-mono font-semibold tracking-[0.22em] uppercase text-[#00E5FF]">
+              <div className="inline-flex items-center gap-3 mb-6">
+                <span className="w-6 h-[1px] bg-[#4F8CFF]" aria-hidden="true" />
+                <span className="text-[11px] font-mono font-medium tracking-[0.2em] uppercase text-[#94A3B8]">
                   QORVAYN PRODUCT · RYNEKA
                 </span>
               </div>
@@ -238,14 +238,14 @@ export default function RynekaPage() {
 
             {/* H1 Heading */}
             <Reveal delay={0.06}>
-              <h1 className="font-display font-extrabold text-[#FFFFFF] text-5xl sm:text-7xl lg:text-8xl tracking-[-0.04em] leading-[0.98] mb-4">
+              <h1 className="font-display font-bold text-[#F8FAFC] text-5xl sm:text-7xl lg:text-8xl tracking-[-0.035em] leading-[1.02] mb-4">
                 RYNEKA
               </h1>
             </Reveal>
 
             {/* Tagline */}
             <Reveal delay={0.1}>
-              <p className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-[#FFFFFF] via-[#CBD5E1] to-[#00E5FF] tracking-tight mb-6">
+              <p className="font-display font-semibold text-2xl sm:text-3xl lg:text-4xl text-[#7DB0FF] tracking-tight mb-6">
                 The Future Thinks With You.
               </p>
             </Reveal>

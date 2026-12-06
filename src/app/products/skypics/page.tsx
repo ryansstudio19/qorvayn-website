@@ -337,16 +337,16 @@ export default function ESkypixxPage() {
 
         <Container className="relative z-10 text-center max-w-4xl py-12">
           <Reveal>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#38BDF8]/10 border border-[#38BDF8]/25 backdrop-blur-md mb-8">
-              <span className="w-2 h-2 rounded-full bg-[#00E5FF] animate-pulse" />
-              <span className="text-xs font-mono font-bold tracking-[0.25em] uppercase text-[#38BDF8]">
-                QORVAYN PRODUCT
+            <div className="inline-flex items-center gap-3 mb-7">
+              <span className="w-6 h-[1px] bg-[#38BDF8]" aria-hidden="true" />
+              <span className="text-[11px] font-mono font-medium tracking-[0.2em] uppercase text-[#94A3B8]">
+                QORVAYN PRODUCT · VISUAL PLATFORM
               </span>
             </div>
           </Reveal>
 
           <Reveal delay={0.06}>
-            <h1 className="font-display font-extrabold text-[#FFFFFF] text-6xl sm:text-7xl lg:text-8xl tracking-tight mb-6">
+            <h1 className="font-display font-bold text-[#F8FAFC] text-6xl sm:text-7xl lg:text-8xl tracking-[-0.035em] mb-6">
               eSkypixx
             </h1>
           </Reveal>

@@ -29,16 +29,16 @@ export default function ProductsPage() {
         <Container className="relative z-10 py-24 sm:py-32">
           <div className="max-w-3xl">
             <Reveal>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF] animate-pulse" />
-                <span className="text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#4F8CFF]">
+              <div className="inline-flex items-center gap-3 mb-6">
+                <span className="w-6 h-[1px] bg-[#4F8CFF]" aria-hidden="true" />
+                <span className="text-[11px] font-mono font-medium tracking-[0.2em] uppercase text-[#94A3B8]">
                   QORVAYN ECOSYSTEM
                 </span>
               </div>
             </Reveal>
 
             <Reveal delay={0.06}>
-              <h1 className="font-display font-extrabold text-[#F5F7FA] text-4xl sm:text-6xl lg:text-7xl leading-[1.06] tracking-tight mb-6">
+              <h1 className="font-display font-bold text-[#F8FAFC] text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-[-0.035em] mb-6">
                 Different products. One human-centered direction.
               </h1>
             </Reveal>

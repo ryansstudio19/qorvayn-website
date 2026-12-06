@@ -78,6 +78,7 @@ export function Footer() {
                 { label: 'Products', href: '/products' },
                 { label: 'Team', href: '/team' },
                 { label: 'Future', href: '/future' },
+                { label: 'Blog', href: '/blog' },
                 { label: 'Changelog', href: '/changelog' },
                 { label: 'Contact', href: '/contact' },
               ].map(({ label, href }) => (

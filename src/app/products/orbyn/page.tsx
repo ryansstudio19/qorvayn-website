@@ -245,15 +245,17 @@ export default function OrbynPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#F43F5E]/10 border border-[#F43F5E]/30 text-[#FB7185] text-xs font-mono uppercase tracking-[0.2em]">
-                <span className="w-2 h-2 rounded-full bg-[#F43F5E] animate-pulse" />
-                <span>LIVE BETA · PRIVATE COUPLE SANCTUARY</span>
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1px] bg-[#F43F5E]" aria-hidden="true" />
+                <span className="text-[11px] font-mono font-medium uppercase tracking-[0.2em] text-[#FB7185]">
+                  LIVE BETA · PRIVATE COUPLE SANCTUARY
+                </span>
               </div>
             </div>
           </Reveal>
 
           <Reveal delay={0.08}>
-            <h1 className="font-display font-extrabold text-5xl sm:text-7xl lg:text-8xl tracking-tight text-white leading-[1.03] mb-6">
+            <h1 className="font-display font-bold text-5xl sm:text-7xl lg:text-8xl tracking-[-0.035em] text-[#F8FAFC] leading-[1.03] mb-6">
               Orbyn
             </h1>
           </Reveal>

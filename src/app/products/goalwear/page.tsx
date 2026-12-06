@@ -119,9 +119,9 @@ export default function GoalWearPage() {
 
         <Container className="relative z-10 text-center max-w-4xl py-12">
           <Reveal>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#00FF66]/10 border border-[#00FF66]/25 backdrop-blur-md mb-8">
-              <span className="w-2 h-2 rounded-full bg-[#00FF66] animate-pulse" />
-              <span className="text-xs font-mono font-bold tracking-[0.25em] uppercase text-[#00FF66]">
+            <div className="inline-flex items-center gap-3 mb-7">
+              <span className="w-6 h-[1px] bg-[#00FF66]" aria-hidden="true" />
+              <span className="text-[11px] font-mono font-medium tracking-[0.2em] uppercase text-[#94A3B8]">
                 QORVAYN COMMERCE · GOALWEAR
               </span>
             </div>
